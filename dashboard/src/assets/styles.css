@@ -1,0 +1,78 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #fafafa;
+  color: #1c1c1e;
+  margin: 0;
+  padding: 0;
+}
+
+/* CARDS — Apple + ton rosado da imagem */
+.card {
+  background: #ffffff;
+  border: 1px solid #eed6d6;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+  transition: 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #aa6a6a;
+  margin-bottom: 14px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e3cfcf;
+  background-color: #fff;
+  transition: 0.2s;
+  margin-bottom: 10px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #d59595;
+  box-shadow: 0 0 0 3px rgba(220,150,150,0.25);
+}
+
+.btn {
+  width: 100%;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, #d87c7c, #c56a6a);
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: linear-gradient(to bottom, #ca6d6d, #b85a5a);
+}
+
+.date-tag {
+  background: #b84848;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 500;
+  width: max-content;
+}
+
+.history-card {
+  border-left: 4px solid #c76363;
+  padding-left: 14px;
+}
